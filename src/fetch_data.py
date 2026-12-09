@@ -63,7 +63,7 @@ def fetch_weather(latitude, longitude, start_date, end_date):
 if __name__ == "__main__":
     # archive data is a few days behind, so end one week before today
     end = date.today() - timedelta(days=7)
-    start = end - timedelta(days=5 * 365)
+    start = end - timedelta(days=10 * 365)
 
     for city, (lat, lon) in CITIES.items():
         print(f"Downloading {city} weather from {start} to {end} ...")

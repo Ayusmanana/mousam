@@ -10,7 +10,7 @@ def add_features(df):
 
     # season: turn the day of the year into a point on a circle,
     # so 31 Dec and 1 Jan end up close to each other
-    day_of_year = df["date"].dt.dayofyear
+    day_of_year = df["date"].dt.day_of_year
     df["day_sin"] = np.sin(2 * np.pi * day_of_year / 365.25)
     df["day_cos"] = np.cos(2 * np.pi * day_of_year / 365.25)
 

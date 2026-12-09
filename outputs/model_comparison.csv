@@ -1,7 +1,7 @@
 City,Model,Temp MAE (C),Rain F1
 Puri,Linear model,0.817,0.792
-Puri,Random Forest,0.833,0.797
+Puri,Random Forest,0.832,0.795
 Puri,Gradient Boosting,0.835,0.771
 Bhubaneswar,Linear model,1.073,0.82
-Bhubaneswar,Random Forest,1.017,0.816
+Bhubaneswar,Random Forest,1.016,0.82
 Bhubaneswar,Gradient Boosting,1.01,0.797

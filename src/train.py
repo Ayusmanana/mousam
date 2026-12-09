@@ -29,8 +29,10 @@ def split_by_time(df):
 
 
 def get_feature_columns(df):
-    # every column except the date and the answers
-    return [col for col in df.columns if col not in ["date"] + TARGETS]
+    # every column except the date, the answers, and 'precipitation'
+    # (precipitation is the same as rain in Odisha, so it would be counted twice)
+    skip = ["date", "precipitation"] + TARGETS
+    return [col for col in df.columns if col not in skip]
 
 
 def train_temperature_model(train, test, features):

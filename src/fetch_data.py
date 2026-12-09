@@ -9,6 +9,7 @@ CITIES = {
 }
 
 API_URL = "https://archive-api.open-meteo.com/v1/archive"
+FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 
 # weather values we want for each day
 DAILY_VARIABLES = [
@@ -23,7 +24,7 @@ DAILY_VARIABLES = [
     "cloud_cover_mean",
 ]
 
-def fetch_weather(latitude, longitude, start_date, end_date):
+def fetch_weather(latitude, longitude, start_date, end_date, api_url=API_URL):
     params = {
         "latitude": latitude,
         "longitude": longitude,
@@ -33,7 +34,7 @@ def fetch_weather(latitude, longitude, start_date, end_date):
         "timezone": "Asia/Kolkata",
     }
 
-    response = requests.get(API_URL, params=params, timeout=60)
+    response = requests.get(api_url, params=params, timeout=60)
 
     if response.status_code != 200:
         print("Request failed with status", response.status_code)

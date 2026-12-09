@@ -76,8 +76,8 @@ function renderForecast(data) {
 
 function renderReadings(today, basedOn) {
     setText("today-date", formatDate(basedOn));
-    setText("r-max", today.temp_max + "°");
-    setText("r-min", today.temp_min + "°");
+    setText("r-max", today.temp_max.toFixed(1) + "°");
+    setText("r-min", today.temp_min.toFixed(1) + "°");
     setText("r-humidity", today.humidity + "%");
     setText("r-rain", today.rain + " mm");
     setText("r-wind", today.wind_speed + " km/h");
